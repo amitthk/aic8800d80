@@ -23,6 +23,12 @@ Added support for devices with Vendor ID 368B (tested).
 
 Tested on Linux kernel 6.16 with Ubuntu 25.04 and 6.1.0.27 with Debian 12.
 
+Also tested on **Fedora 41** (kernel `6.17.10`) and **Debian 13** (kernel
+`6.12.122+deb13-amd64`) in a KVM/libvirt VM with USB passthrough and WPA2 AP
+mode on an AIC8800D80 "Pandora 88M80" (`1111:1111` -> `a69c:8d80` -> `a69c:8d81`,
+`chip_id=7, chip_mcu_id=0`). See [TESTED_SETUP.md](TESTED_SETUP.md) for the
+step-by-step Linux and VM passthrough instructions.
+
 In [issue #110](https://github.com/shenmintao/aic8800d80/issues/110), a user
 reports Wi-Fi and Bluetooth audio working on one generic AX902 adapter
 (`chip_id=7, chip_mcu_id=1`) with Debian 13 and kernel
